@@ -1,0 +1,1 @@
+<?php require_once('../../../config.php'); require_login(); echo "<h2>Loaded " . basename(__FILE__) . "</h2>";
